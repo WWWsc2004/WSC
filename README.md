@@ -1,0 +1,2 @@
+# WSC
+an agent project
